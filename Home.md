@@ -1,7 +1,7 @@
 Projeto Mostra Cultural 
 Integrantes:
-Isabelli Cunha de Melo
-Lavínia Lis Tavares
-Lucas Forli Cardoso
-Palloma Tiodosio de Sousa
+Isabelli Cunha de Melo : Design e FrontEnd
+Lavínia Lis Tavares : Design e FrontEnd
+Lucas Forli Cardoso : BackEnd
+Palloma Tiodosio de Sousa : BackEnd
 
